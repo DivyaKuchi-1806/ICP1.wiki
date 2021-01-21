@@ -1,19 +1,19 @@
 Welcome to the Web_Introduction wiki!
 
-# Steps for setting up the Git Hub and web strom
+# Steps for setting up the Git Hub and web Strom IDE
 
 ## Creating Repository:
 
-As a part of the ICP, first we need to create account in GitHub. as soon as entered into the github, we have create the repository to load all the required information.
+As a part of the ICP, first, we need to create an account in GitHub. as soon as entered it into GitHub, we have to create a repository to load all the required information.
 
 Please find the below screenshot to check how to create the repository.
 
 ![st](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Creating%20a%20repository.png)
 
 
-## Welcome to the webstrom:
+## Welcome to the web storm:
 
-Installing webstrom to write, clone and execute the source code. below screenshot reffers the main page of the web strom.
+Installing web Strom to write, clone, and execute the source code. The below screenshot refers to the main page of the web.
 
 
 ![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Welcome%20to%20webstrom.png)
@@ -28,7 +28,7 @@ Create a basic Html file(index.html)
 
 ## Output:
 
-Once we execute the html file it returns the output like below.
+Once we execute the HTML file it returns the output like below.
 
 ![Output](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Output.png)
 
@@ -42,7 +42,7 @@ To clone the repository to the local machine.
 
 ## Commit:
 
-If we want to do any changes in the code and we need to commit before push the code to repository. Please find the below screenshot for reference.
+If we want to do any changes in the code and we need to commit before pushing the code to the repository. Please find the below screenshot for reference.
 
 
 ![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/commit.png)
@@ -50,7 +50,7 @@ If we want to do any changes in the code and we need to commit before push the c
 
 ## PullRequest:
 
-Once we push the code to git hub. pull request has been created like below. the authorixed person of the repository need to accept the request. as soon as the person accepting the request then only changes will reflect in the repository.
+Once we push the code to git hub. pull request has been created like below. the authorized person of the repository needs to accept the request. as soon as the person accepting the request then only changes will reflect in the repository.
 
 ![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/pull%20request.png)
 
