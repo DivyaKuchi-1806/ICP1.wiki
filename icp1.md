@@ -54,4 +54,23 @@ Once we push the code to git hub. pull request has been created like below. the 
 
 ![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/pull%20request.png)
 
+
+## Creating an issue:
+
+In Git hub, if you have any doubts or want to share any useful information we can create the issue. please find the below screenshot to know how to create the issue.
+
+![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Issue.png)
+
+
+## Fork:
+
+If we want to create a new project based on the already existed project we can fork the old repository into a new repository. please find the below screenshot for reference.
+
+
+
+
+
+
+
+
 Thank you!
