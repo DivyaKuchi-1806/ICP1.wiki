@@ -1,6 +1,6 @@
 Welcome to the Web_Introduction wiki!
 
-# Steps for setting up the Git Hub and web Strom IDE
+# Steps for setting up the Git Hub and Web Strom IDE
 
 ## Creating Repository:
 
