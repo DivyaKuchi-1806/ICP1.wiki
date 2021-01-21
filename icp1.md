@@ -1,0 +1,57 @@
+Welcome to the Web_Introduction wiki!
+
+# Steps for setting up the Git Hub and web strom
+
+## Creating Repository:
+
+As a part of the ICP, first we need to create account in GitHub. as soon as entered into the github, we have create the repository to load all the required information.
+
+Please find the below screenshot to check how to create the repository.
+
+![st](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Creating%20a%20repository.png)
+
+
+## Welcome to the webstrom:
+
+Installing webstrom to write, clone and execute the source code. below screenshot reffers the main page of the web strom.
+
+
+![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Welcome%20to%20webstrom.png)
+
+
+## Create a HTML/CSS/Javascript file:
+
+Create a basic Html file(index.html) 
+
+![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Input.png)
+
+
+## Output:
+
+Once we execute the html file it returns the output like below.
+
+![Output](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Output.png)
+
+
+## Clone:
+
+To clone the repository to the local machine.
+
+![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/Clone.png)
+
+
+## Commit:
+
+If we want to do any changes in the code and we need to commit before push the code to repository. Please find the below screenshot for reference.
+
+
+![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/commit.png)
+
+
+## PullRequest:
+
+Once we push the code to git hub. pull request has been created like below. the authorixed person of the repository need to accept the request. as soon as the person accepting the request then only changes will reflect in the repository.
+
+![](https://github.com/DivyaKuchi-1806/Web_Introduction/blob/main/Documentation/pull%20request.png)
+
+Thank you!
