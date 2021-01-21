@@ -2,7 +2,7 @@ Welcome to the Web_Introduction wiki!
 
 # Steps for setting up the Git Hub and Web Strom IDE
 
-## Creating Repository:
+## Creating a Repository:
 
 As a part of the ICP, first, we need to create an account in GitHub. as soon as entered it into GitHub, we have to create a repository to load all the required information.
 
